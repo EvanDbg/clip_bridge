@@ -1,0 +1,63 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig
+> Task :app:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:checkDebugDuplicateClasses
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:mergeLibDexDebug
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:mergeExtDexDebug
+> Task :app:kspDebugKotlin
+
+> Task :app:compileDebugKotlin
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/service/ClipboardService.kt:13:8 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/service/ClipboardService.kt:203:9 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/service/ClipboardService.kt:212:13 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/service/TransparentClipboardActivity.kt:8:8 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/service/TransparentClipboardActivity.kt:59:21 'class LocalBroadcastManager : Any' is deprecated. Deprecated in Java.
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/service/TransparentClipboardActivity.kt:74:9 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/ui/MainActivity.kt:286:44 'val Icons.Filled.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Send.
+w: file:///D:/00_Dev/Github/clip_bridge/android/app/src/main/java/com/clipbridge/android/ui/screen/settings/SettingsScreen.kt:43:44 'val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:hiltAggregateDepsDebug
+> Task :app:hiltJavaCompileDebug
+> Task :app:processDebugJavaRes
+> Task :app:transformDebugClassesWithAsm
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 54s
+39 actionable tasks: 39 executed

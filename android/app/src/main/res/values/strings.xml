@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipBridge</string>
+    
+    <!-- Service -->
+    <string name="service_notification_title">ClipBridge正在运行</string>
+    <string name="service_notification_content">已连接 | 最后同步: %s</string>
+    <string name="service_notification_disconnected">未连接</string>
+    <string name="service_notification_channel_name">剪贴板同步服务</string>
+    <string name="service_notification_channel_description">保持剪贴板同步服务运行</string>
+    
+    <!-- Notification Channel Names -->
+    <string name="notification_channel_service">后台服务</string>
+    <string name="notification_channel_service_desc">保持剪贴板同步服务运行</string>
+    <string name="notification_channel_sync">同步通知</string>
+    <string name="notification_channel_sync_desc">显示剪贴板同步状态</string>
+    <string name="sync_text_title">已同步文本</string>
+    <string name="sync_image_title">已同步图片</string>
+    <string name="sync_file_title">已同步文件</string>
+    <string name="uploading_title">正在上传...</string>
+    <string name="downloading_title">正在下载...</string>
+    
+    <!-- Main Screen -->
+    <string name="main_title">ClipBridge</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_disconnected">未连接</string>
+    <string name="status_connecting">连接中...</string>
+    <string name="device_id">设备ID: %s</string>
+    <string name="last_sync">最后同步</string>
+    <string name="never_synced">暂无同步记录</string>
+    <string name="pause_sync">暂停同步</string>
+    <string name="resume_sync">恢复同步</string>
+    <string name="sync_paused">同步已暂停</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings_title">设置</string>
+    <string name="server_configuration">服务器配置</string>
+    <string name="server_url">服务器地址</string>
+    <string name="server_url_hint">wss://your-worker.workers.dev/ws</string>
+    <string name="auth_token">认证Token</string>
+    <string name="auth_token_hint">输入你的Auth Token</string>
+    <string name="device_id_label">设备ID</string>
+    <string name="device_id_hint">android_device</string>
+    
+    <string name="sync_options">同步选项</string>
+    <string name="auto_sync_text">自动同步文本</string>
+    <string name="auto_sync_images">自动同步图片</string>
+    <string name="auto_sync_files">自动同步文件</string>
+    <string name="file_size_limit">文件大小限制</string>
+    <string name="file_size_limit_value">100 MB</string>
+    
+    <string name="advanced_options">高级选项</string>
+    <string name="keep_alive">省电模式下保持连接</string>
+    <string name="save_images_to_gallery">图片自动保存到相册</string>
+    <string name="show_sync_notifications">显示同步通知</string>
+    <string name="clear_cache">清空本地缓存</string>
+    <string name="start_on_boot">开机自启</string>
+    
+    <!-- Actions -->
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="retry">重试</string>
+    
+    <!-- Errors -->
+    <string name="error_connection_failed">连接失败</string>
+    <string name="error_upload_failed">上传失败</string>
+    <string name="error_download_failed">下载失败</string>
+    <string name="error_file_too_large">文件过大（超过100MB）</string>
+    <string name="error_invalid_config">配置信息不完整</string>
+    
+    <!-- Permissions -->
+    <string name="permission_notification_title">需要通知权限</string>
+    <string name="permission_notification_message">ClipBridge需要通知权限以显示同步状态</string>
+    <string name="permission_battery_title">关闭电池优化</string>
+    <string name="permission_battery_message">为了保持后台运行，建议关闭电池优化</string>
+    <string name="go_to_settings">前往设置</string>
+    
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_description">允许 ClipBridge 在后台读取和同步剪贴板内容。开启后，应用可以在后台自动同步您复制的文字、图片和文件。</string>
+    <string name="accessibility_service_title">后台剪贴板访问</string>
+    <string name="accessibility_not_enabled_title">需要无障碍权限</string>
+    <string name="accessibility_not_enabled_message">为了在后台同步剪贴板，请开启 ClipBridge 的无障碍服务权限。</string>
+    <string name="enable_accessibility">开启无障碍服务</string>
+    
+    <!-- Floating Button -->
+    <string name="floating_button">悬浮球</string>
+    <string name="floating_button_enabled">启用悬浮球</string>
+    <string name="floating_button_description">在屏幕边缘显示悬浮球，点击即可同步剪贴板</string>
+    <string name="floating_permission_title">需要悬浮窗权限</string>
+    <string name="floating_permission_message">为了显示悬浮球，请授予 ClipBridge 悬浮窗权限。</string>
+    <string name="grant_permission">授予权限</string>
+    
+    <!-- Shizuku -->
+    <string name="shizuku_logcat">Shizuku 日志监控</string>
+    <string name="shizuku_status_not_installed">未安装 Shizuku</string>
+    <string name="shizuku_status_not_running">Shizuku 未运行</string>
+    <string name="shizuku_status_no_permission">未授权 Shizuku</string>
+    <string name="shizuku_status_ready">Shizuku 已就绪</string>
+    <string name="shizuku_enable">启用日志监控</string>
+    <string name="shizuku_description">使用 Shizuku 读取系统日志以检测剪贴板变化，实现真正的后台同步</string>
+    <string name="shizuku_install_guide">请先安装 Shizuku 应用并通过 ADB 激活</string>
+    <string name="install_shizuku">安装 Shizuku</string>
+    
+    <!-- About -->
+    <string name="about">关于</string>
+    <string name="version">版本 %s</string>
+    <string name="about_description">跨平台剪贴板同步工具</string>
+</resources>

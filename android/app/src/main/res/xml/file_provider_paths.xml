@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cache directory for temporary clipboard files -->
+    <cache-path name="clipboard_cache" path="." />
+    
+    <!-- Files directory -->
+    <files-path name="clipboard_files" path="." />
+    
+    <!-- External cache -->
+    <external-cache-path name="external_clipboard_cache" path="." />
+</paths>

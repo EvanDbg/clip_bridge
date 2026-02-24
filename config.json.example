@@ -1,0 +1,5 @@
+{
+  "server_url": "wss://clipbridge-worker.your-subdomain.workers.dev/ws",
+  "token": "paste-your-token-here-32-chars",
+  "device_id": "my_device_01"
+}

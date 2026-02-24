@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 应用基本信息 -->
+    <key>CFBundleName</key>
+    <string>ClipBridge</string>
+    
+    <key>CFBundleDisplayName</key>
+    <string>ClipBridge</string>
+    
+    <key>CFBundleIdentifier</key>
+    <string>com.clipbridge.app</string>
+    
+    <key>CFBundleVersion</key>
+    <string>1.0.0</string>
+    
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    
+    <!-- 可执行文件名 -->
+    <key>CFBundleExecutable</key>
+    <string>clipbridge</string>
+    
+    <!-- 包类型 -->
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    
+    <!-- 签名标识 -->
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    
+    <!-- 支持的系统架构 -->
+    <key>LSArchitecturePriority</key>
+    <array>
+        <string>arm64</string>
+        <string>x86_64</string>
+    </array>
+    
+    <!-- 最低系统版本 -->
+    <key>LSMinimumSystemVersion</key>
+    <string>10.13</string>
+    
+    <!-- 后台应用，不显示在 Dock 中（仅托盘图标） -->
+    <key>LSUIElement</key>
+    <true/>
+    
+    <!-- 版权信息 -->
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 ClipBridge. All rights reserved.</string>
+    
+    <!-- 高 DPI 支持 -->
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    
+    <!-- 禁用 App Nap（保持后台运行） -->
+    <key>NSAppSleepDisabled</key>
+    <true/>
+</dict>
+</plist>

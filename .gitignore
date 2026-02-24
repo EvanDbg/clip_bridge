@@ -1,0 +1,54 @@
+# Build outputs
+build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+clipbridge
+clipbridge-*
+
+# Test binaries
+*.test
+
+# Go workspace file
+go.work
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config file (contains sensitive token)
+config.json
+
+# Temporary files
+*.log
+*.tmp
+/tmp/
+
+# Node modules (for Wrangler)
+node_modules/
+package-lock.json
+
+# Wrangler
+.wrangler/
+wrangler.toml.bak
+
+# Distribution
+dist/
+
+# Seafile conflict files
+*SFConflict*
+
+# Claude
+.claude/
+
+# Large binaries
+*.jar

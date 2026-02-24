@@ -1,0 +1,29 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+local.properties
+captures/
+.externalNativeBuild
+.cxx
+
+# Keystore files
+*.jks
+*.keystore
+
+# Generated files
+bin/
+gen/
+out/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
